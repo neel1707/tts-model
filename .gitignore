@@ -1,0 +1,33 @@
+# Large files
+*.wav
+*.mp3
+*.flac
+
+# Dataset (too large for git)
+LJSpeech-1.1/
+
+# Model checkpoints (large files)
+checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output files
+output/
+trained_output.wav
+output.wav
